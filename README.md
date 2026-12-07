@@ -1910,6 +1910,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/shivani26-bot/DSA-questions/tree/master/0164-maximum-gap) |
+| [0287-find-the-duplicate-number](https://github.com/shivani26-bot/DSA-questions/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/shivani26-bot/DSA-questions/tree/master/0523-continuous-subarray-sum) |
 ## Bucket Sort
 |  |
@@ -1920,4 +1921,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/shivani26-bot/DSA-questions/tree/master/0164-maximum-gap) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/shivani26-bot/DSA-questions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
